@@ -27,4 +27,5 @@
  
 # Возможные технологии
 [Neo4j](https://neo4j.com/)
+[OrientDB](http://orientdb.com/orientdb/)
 
