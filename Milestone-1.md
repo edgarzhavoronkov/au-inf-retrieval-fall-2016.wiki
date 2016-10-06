@@ -25,5 +25,6 @@
 # Источники данных:
 [Pew!](http://labrosa.ee.columbia.edu/millionsong/lastfm#getting). Я не хочу заливать гигабайт текста в репозиторий =(
  
-
+# Возможные технологии
+[Neo4j](https://neo4j.com/)
 
